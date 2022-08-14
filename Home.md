@@ -2,7 +2,7 @@
 
 ## 1. 개요
 
-## 2. (변수)[02 변수]
+## 2. [변수](https://github.com/k1mjunyoung/java/02Variable)
 1. 변수와 상수
 2. 변수의 타입
 3. 진법
